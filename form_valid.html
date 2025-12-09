@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <form id="myForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <input type="submit" value="Submit">
+        <p id="error-msg" class="error"></p>
+    </form>
+
+    <script>
+        document.getElementById('myForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            let name = document.getElementById('name').value.trim();
+            let email = document.getElementById('email').value.trim();
+            let errorMsg = '';
+
+            if (name === '') {
+                errorMsg += 'Name is required. ';
+            }
+            if (email === '') {
+                errorMsg += 'Email is required.';
+            }
+
+            if (errorMsg !== '') {
+                document.getElementById('error-msg').innerText = errorMsg;
+            } else {
+                // Form is valid, you can submit it or do something else
+                document.getElementById('error-msg').innerText = '';
+                alert('Form submitted successfully!');
+            }
+        });
+    </script>
+</body>
+</html>

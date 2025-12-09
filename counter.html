@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Conter</title>
+    </head>
+<body>
+
+<h2>Simple Counter</h2>
+
+<p id="count">0</p>
+
+<button id="increaseBtn" style="color: blue;">Increase</button>
+
+<script>
+  let count = 0;
+
+  document.getElementById("increaseBtn").addEventListener("click", function () {
+    count++;
+    document.getElementById("count").textContent = count;
+  });
+</script>
+
+</body>
+</html>

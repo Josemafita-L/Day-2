@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM TASK</title>
+        <style>
+            #para{
+                color:blue;
+            }
+        </style>
+    </head>
+    <body>
+        <button id="btn">Click me!</button>
+        <p id="para">This is a paragraph</p>
+
+        <script>
+            document.getElementById('btn').addEventListener('click', function() {
+                document.getElementById('para').innerText = 'Button clicked! Paragraph changed';
+            });
+        </script>
+    </body>
+</html>
